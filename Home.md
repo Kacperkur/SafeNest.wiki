@@ -1,4 +1,4 @@
-![](https://drive.google.com/file/d/161nNBNicOvE31TwPOSFihr9QSAY3l2u3/view?usp=sharing)
+![](https://pbs.twimg.com/media/Fba0rk0XEAEn8Ix?format=jpg&name=large)
 # Welcome to the SafeNest wiki!  
 SafeNest is an app meant to provide users with the tools they need to find their next safe home.  
 Using our tools, users will be able to find rental listings in desired locations and make decisions on the safety of those locations. Users will be able to follow our golden path to create an account, onboard with their personal information, view and search in a map to see desired listings, filter listings, save listings, message landlords, edit their settings, and more. 
