@@ -1,1 +1,0 @@
-[Next page](https://github.com/Kacperkur/SafeNest/wiki/Database-Schema)
