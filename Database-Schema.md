@@ -1,3 +1,4 @@
+![](https://media.tenor.com/EFDwfjT2GuQAAAAM/spinning-cat.gif)
 ### Purpose
 
 ### Database Diagram
