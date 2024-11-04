@@ -8,4 +8,4 @@
 
 ### JSON Schema
 
-[Next page}(https://github.com/Kacperkur/SafeNest/wiki/Metrics)
+[Next page](https://github.com/Kacperkur/SafeNest/wiki/Metrics)
