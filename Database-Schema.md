@@ -58,9 +58,73 @@ flowchart LR
 ```
 
 ### Collections and Documents
+The user collection in our Firestore database contains documents that store user information, with birth date, created time, display name, email, phone number, photo URL, UID, and saved listings being included. These fields ensure that each user’s profile is custom tailored to their needs, while still allowing authentication and user management. On the other hand, the listings collection is designed to store detailed information about rental properties. Each document within this collection includes area, bathroom count, bedroom count, city, latitude, longitude, lot area, rent estimate, state, street, and zip code. This detailed structure allows for efficient querying and retrieval of property listings, providing users with accurate and relevant rental information. These listing documents are saved and referenced within the saved listings documents in the user collection.
 
 ### Fields and Data Types
+In our Firestore database, each document within the user collection contains fields with specific data types to store user information. The data types for each field are as follows, birth date (timestamp), created time (timestamp), display name (string), email (string), phone number (string), photo URL (string), UID (string), and saved listings (array of references to listing documents). This structure ensures that user data is stored in a clear and concise manner. Similarly, documents in the listings collection contain fields with data types as follows, area (number), bathroom count (number), bedroom count (number), city (string), latitude (number), longitude (number), lot area (number), rent estimate (number), state (string), street (string), and zip code (string). These fields and their respective data types allow for efficient querying and retrieval of rental property information, ensuring that users receive accurate and relevant data.
 
 ### JSON Schema
+### Users Collection Schema:  
+{  
+  "type": "object",  
+  "properties": {  
+    "birth_date": { "type": "string", "format": "date-time" },  
+    "created_time": { "type": "string", "format": "date-time" },  
+    "display_name": { "type": "string" },  
+    "email": { "type": "string", "format": "email" },  
+    "phone_number": { "type": "string" },  
+    "photo_url": { "type": "string", "format": "uri" },  
+    "uid": { "type": "string" },  
+    "saved_listings": {  
+      "type": "array",  
+      "items": { "type": "string" }  
+    }  
+  },  
+  "required": [  
+    "birth_date",  
+    "created_time",  
+    "display_name",  
+    "email",  
+    "uid"  
+  ]  
+}  
+
+### Rental Listings Collection Schema:  
+{  
+  "type": "object",  
+  "properties": {  
+    "area": { "type": "number" },  
+    "bathroom": { "type": "number" },  
+    "bedroom": { "type": "number" },  
+    "city": { "type": "string" },  
+    "latitude": { "type": "number", "minimum": -90, "maximum": 90 },  
+    "listed_price": { "type": "number" },  
+    "longitude": { "type": "number", "minimum": -180, "maximum": 180 },  
+    "lot_area": { "type": "number" },  
+    "market_estimate": { "type": "number" },  
+    "pp_sq": { "type": "number" },  
+    "rent_estimate": { "type": "number" },  
+    "state": { "type": "string" },  
+    "street": { "type": "string" },  
+    "zipcode": { "type": "string" }  
+  },  
+  "required": [  
+    "area",  
+    "bathroom",  
+    "bedroom",  
+    "city",  
+    "latitude",  
+    "listed_price",  
+    "longitude",  
+    "lot_area",  
+    "market_estimate",  
+    "pp_sq",  
+    "rent_estimate",  
+    "state",  
+    "street",  
+    "zipcode"  
+  ]  
+}  
+
 
 [Next page](https://github.com/Kacperkur/SafeNest/wiki/Metrics)
