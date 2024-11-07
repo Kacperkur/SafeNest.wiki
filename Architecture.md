@@ -35,6 +35,9 @@ CC -->|Function Responses| D
 AAA --> AA   
 AAA --> BB   
 AAA --> CC  
+
+style Frontend fill:#BBDEFB
+style Backend stroke:none,fill:#E1BEE7
 ```  
 ### Frontend Architecture
 For our frontend, we leveraged the plethora of UI / UX components available in FlutterFlow. From its library, we incorporated a variety of widgets, including layout widgets like columns, rows, and containers, as well as text widgets such as text and text fields. We also utilized interactive elements like icon buttons, regular buttons, and choice chips, along with navigation components such as TabBars and drawers. To display dynamic content, we employed list views, and for specialized functionality, we integrated a Google Maps widget. These components collectively enabled us to create a seamless and intuitive user interface, significantly enhancing the overall user experience.
